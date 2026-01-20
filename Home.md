@@ -1,9 +1,8 @@
-## 🤖 AI Analyst Team
-Inteligentny Ekosystem Wieloagentowy 
-**Demo:** [AI Analyst Team](https://analystaiteam.netlify.app/)  
-**Wersja:** 1.0.0 Enterprise Edition  
+## 🤖 AI Analyst Team Inteligentny Ekosystem Wieloagentowy 
+**Demo:** [AI Analyst Team](https://analystaiteam.netlify.app/)
+**Wersja:** 1.0.0 Enterprise Edition 
 **Status:** Production-Ready PoC
-**LinkedIn:** [Karolina Stasiarczyk- znajdź mnie](https://www.linkedin.com/in/karolina-stasiarczyk/)    
+**LinkedIn:** [Karolina Stasiarczyk- znajdź mnie](https://www.linkedin.com/in/karolina-stasiarczyk/)
 **Dokumentacja:** [docs.ai-analyst.com](https://docs.ai-analyst.com)
 ---
 
