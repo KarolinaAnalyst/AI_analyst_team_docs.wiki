@@ -1,4 +1,4 @@
-🤖 AI Analyst Team
+## 🤖 AI Analyst Team
 Inteligentny Ekosystem Wieloagentowy 
 **Demo:** [AI Analyst Team](https://analystaiteam.netlify.app/)  
 **Wersja:** 1.0.0 Enterprise Edition  
