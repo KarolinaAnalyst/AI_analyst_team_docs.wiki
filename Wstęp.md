@@ -497,7 +497,7 @@ graph LR
     A[🚀 Rozpocznij] --> B[📥 Upload plików<br/>testowych]
     B --> C[⚡ Zobacz magię<br/>w 10 sekund]
     C --> D[📊 Otrzymaj raport<br/>+ koszt analizy]
-    D --> E[💎 Zadecyduj:<br/>ROI > 300%]
+    D --> E[💎 Zadecyduj, dopytaj]
     
     style A fill:#51cf66,stroke:#2f9e44,stroke-width:3px
     style E fill:#ffd43b,stroke:#fab005,stroke-width:3px
