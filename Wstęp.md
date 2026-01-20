@@ -8,6 +8,7 @@
 **LinkedIn:** [Karolina Stasiarczyk- znajdź mnie](https://www.linkedin.com/in/karolina-stasiarczyk/)
 
 **Dokumentacja:** [docs.ai-analyst.com](https://docs.ai-analyst.com)
+
 ---
 
 ## 📊 Slajd 1: Problem Biznesowy i Rozwiązanie
