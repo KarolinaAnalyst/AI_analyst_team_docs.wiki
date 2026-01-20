@@ -7,7 +7,7 @@
 
 **LinkedIn:** [Karolina Stasiarczyk- znajdź mnie](https://www.linkedin.com/in/karolina-stasiarczyk/)
 
-**Dokumentacja:** [docs.ai-analyst.com](https://docs.ai-analyst.com)
+**Dokumentacja:** [Github Wiki](https://github.com/KarolinaAnalyst/AI_analyst_team_docs/wiki/Dokumentacja)
 
 ---
 
