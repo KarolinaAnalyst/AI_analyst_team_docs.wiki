@@ -1,4 +1,4 @@
-graph TB
+``graph TB
     subgraph Input["📥 Wejście Użytkownika"]
         USER[Analityk/Architekt]
         FILES[Pliki: DOCX, SQL, XMI, BPMN]
