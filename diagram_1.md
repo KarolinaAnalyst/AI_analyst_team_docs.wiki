@@ -1,4 +1,5 @@
-``graph TB
+```mermaid
+graph TB
     subgraph Input["📥 Wejście Użytkownika"]
         USER[Analityk/Architekt]
         FILES[Pliki: DOCX, SQL, XMI, BPMN]
@@ -54,3 +55,4 @@
     style ORCH fill:#00d4ff,stroke:#0099cc,stroke-width:2px
     style A5 fill:#51cf66,stroke:#2f9e44,stroke-width:2px
     style Output fill:#d0bfff,stroke:#9775fa,stroke-width:2px
+```
